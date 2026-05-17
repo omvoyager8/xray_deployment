@@ -1,0 +1,10 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+tensorflow
+opencv-python
+boto3
+flask
+gunicorn
+flask-cors
